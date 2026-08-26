@@ -11,12 +11,13 @@ from the terminal or via MCP tool calls, instead of hand-writing UI.
   `get_theme`, bookmarks + bookmark lists, teams, `get_usage`, `generate`, and
   edit/delete for components/themes/templates. Metadata search is free;
   component code, generation and writes are metered.
-- **Skills** — four focused Agent Skills that teach the `21st` CLI
+- **Skills** — seven focused Agent Skills that teach the `21st` CLI
   (`npx @21st-dev/cli`), auto-activating when the project has a
   `components.json`: `21st-cli-use` (search / install), `21st-ai` (generate,
   iterate on, and grab code from 21st AI drafts), `21st-registry` (publish &
   manage components/themes/templates), and `21st-design-sync` (publish the
-  project's design tokens as a theme).
+  project's design tokens as a theme), plus project-aware Build, Explore, and
+  Review workflows.
 
 ## Install
 
