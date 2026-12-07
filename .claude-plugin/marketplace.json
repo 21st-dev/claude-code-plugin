@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "The 21st.dev plugin marketplace: search, install and publish React/shadcn components, themes and templates for coding agents.",
-    "version": "0.5.3"
+    "version": "0.5.4"
   },
   "plugins": [
     {
       "name": "21st",
       "source": "./plugins/21st",
       "description": "Find, generate, build, explore, review, and publish project-aware UI, and create editable product videos with nine 21st.dev skills plus the remote 21st MCP server.",
-      "version": "0.5.3",
+      "version": "0.5.4",
       "author": {
         "name": "21st.dev",
         "url": "https://21st.dev"
@@ -22,10 +22,15 @@
       "keywords": [
         "react",
         "shadcn",
+        "tailwind",
         "ui",
+        "ui components",
         "components",
-        "mcp",
+        "design",
+        "landing page",
+        "templates",
         "frontend",
+        "mcp",
         "cli"
       ]
     }
