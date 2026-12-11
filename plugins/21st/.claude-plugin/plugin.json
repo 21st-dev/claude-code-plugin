@@ -1,7 +1,7 @@
 {
   "name": "21st",
-  "description": "Find, generate, build, explore, review, and publish project-aware UI, and create editable product videos with nine 21st.dev skills plus the remote 21st MCP server.",
-  "version": "0.5.5",
+  "description": "Find, show, create and check UI with 21st: search 12k+ components, themes, templates and real landing-page sections, put options in front of the user to pick, draft new UI with 21st AI, and review UI code against one design rule set.",
+  "version": "0.6.0",
   "author": {
     "name": "21st.dev",
     "url": "https://21st.dev"

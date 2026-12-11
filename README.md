@@ -7,18 +7,18 @@ from the terminal or via MCP tool calls, instead of hand-writing UI.
 ## What's inside
 
 - **MCP server `21st`** — the remote endpoint `https://21st.dev/api/mcp`
-  (JSON-RPC over HTTP), exposing 21 tools: `search`, `get_component`,
-  `get_theme`, bookmarks + bookmark lists, teams, `get_usage`, `generate`, and
-  edit/delete for components/themes/templates. Metadata search is free;
-  component code, generation and writes are metered.
-- **Skills**: nine focused Agent Skills that teach the `21st` CLI
-  (`npx @21st-dev/cli`), auto-activating when the project has a
-  `components.json`: `21st-cli-use` (search / install), `21st-ai` (generate,
-  iterate on, and grab code from 21st AI drafts), `21st-registry` (publish &
-  manage components/themes/templates), and `21st-design-sync` (publish the
-  project's design tokens as a theme), plus project-aware Build, Explore, and
-  Review workflows, and `21st-video` for editable product videos through the
-  server's video tools.
+  (JSON-RPC over HTTP). It lists four tools: `find` (components, themes,
+  templates, real landing-page sections and logos, and the code for one
+  result), `show` (put options in front of the user to pick), `create` (21st
+  AI drafts and editable videos), `check` (review UI code against one design
+  rule set) and `more` (list and call every other tool: bookmarks, teams,
+  publishing, usage). Search is
+  free; component code, generation and writes are metered.
+- **Skills**: the default `21st` skill (find, show, create, check, build and review UI
+  in the project's own language), plus four optional packs: `21st-registry`
+  (publish and manage components, themes and templates), `21st-design-sync`
+  (publish the project's design tokens as a theme), `21st-video` (editable
+  product videos) and `21st-ai` (generate and iterate with hosted 21st AI).
 
 ## Install
 
@@ -36,9 +36,8 @@ from the terminal or via MCP tool calls, instead of hand-writing UI.
 2. Restart Claude Code (or reload), run `/mcp`, pick `plugin:21st:21st`,
    choose Authenticate and sign in to 21st in the browser.
 
-3. Verify with `/mcp`: you should see the `21st` server connected with its
-   full tool list (`search`, `get_component`, `get_theme`, bookmarks, teams,
-   `generate` and the rest).
+3. Verify with `/mcp`: you should see the `21st` server connected with
+   `find`, `show`, `create`, `check` and `more`.
 
 ## Auth
 
@@ -66,14 +65,12 @@ plugins/
       plugin.json           # skills + mcpServers (via ${CLAUDE_PLUGIN_ROOT})
     .mcp.json               # remote 21st MCP (OAuth sign-in via /mcp)
     skills/
-      21st-cli-use/
-        SKILL.md            # bundled Agent Skills (same source as
-      21st-ai/              # https://21st.dev/api/skills/<name>)
-        SKILL.md
-      21st-registry/
-        SKILL.md
+      21st/                 # default skill (same source as
+        SKILL.md            # https://21st.dev/.well-known/skills/<name>/SKILL.md)
+      21st-registry/        # optional packs
       21st-design-sync/
-        SKILL.md
+      21st-video/
+      21st-ai/
 ```
 
 Bundled paths in `plugin.json` use `${CLAUDE_PLUGIN_ROOT}` so they resolve
