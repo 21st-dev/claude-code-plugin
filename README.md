@@ -75,3 +75,9 @@ plugins/
 
 Bundled paths in `plugin.json` use `${CLAUDE_PLUGIN_ROOT}` so they resolve
 regardless of where the plugin is installed.
+
+## Community and support
+
+[Join the 21st community on X](https://x.com/i/chat/group_join/g2131617220790821258/8G9mRT8ILp) for setup questions and feedback.
+For account or billing issues, [contact support privately](https://21st.dev/mcp/support).
+Keep API keys and account details out of the group chat.
