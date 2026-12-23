@@ -8,6 +8,8 @@
 
 <h1 align="center">21st for Claude Code</h1>
 
+<p align="center"><strong>Give your agent taste</strong></p>
+
 <p align="center">
   Claude finds real interfaces with their code, shows you options
   and checks the UI it wrote.

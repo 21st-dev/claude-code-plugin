@@ -5,14 +5,14 @@
     "url": "https://21st.dev"
   },
   "metadata": {
-    "description": "21st for Claude Code: real UI with its code, design checks and canvases.",
+    "description": "21st for Claude Code. Give your agent taste: real UI with its code, design checks and canvases.",
     "version": "0.7.0"
   },
   "plugins": [
     {
       "name": "21st",
       "source": "./plugins/21st",
-      "description": "Find real UI components, themes and landing page sections with their code, pick from previews, check UI code against one set of design rules, and draw screens on canvases with the 21st CLI.",
+      "description": "Give your agent taste. Find real UI components, themes and landing page sections with their code, pick from previews, check UI code against one set of design rules, and draw screens on canvases with the 21st CLI.",
       "version": "0.7.0",
       "author": {
         "name": "21st.dev",

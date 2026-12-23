@@ -1,5 +1,7 @@
 # 21st
 
+**Give your agent taste.**
+
 Find real UI and build with it, without leaving Claude. Ask for a pricing
 section, a sign-in form or a dark theme: Claude searches 21st, shows you a few
 options with previews, and adds the one you pick to your project in its own
