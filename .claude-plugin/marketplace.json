@@ -5,33 +5,31 @@
     "url": "https://21st.dev"
   },
   "metadata": {
-    "description": "The 21st.dev plugin marketplace: search, install and publish React/shadcn components, themes and templates for coding agents.",
-    "version": "0.6.2"
+    "description": "21st for Claude Code: real UI with its code, design checks and canvases.",
+    "version": "0.7.0"
   },
   "plugins": [
     {
       "name": "21st",
       "source": "./plugins/21st",
-      "description": "Find, show, create and check UI with 21st: search 12k+ components, themes, templates and real landing-page sections, put options in front of the user to pick, draft new UI with 21st AI, and review UI code against one design rule set.",
-      "version": "0.6.2",
+      "description": "Find real UI components, themes and landing page sections with their code, pick from previews, check UI code against one set of design rules, and draw screens on canvases with the 21st CLI.",
+      "version": "0.7.0",
       "author": {
         "name": "21st.dev",
         "url": "https://21st.dev"
       },
       "homepage": "https://21st.dev",
       "keywords": [
+        "21st",
         "react",
         "shadcn",
         "tailwind",
         "ui",
-        "ui components",
-        "components",
+        "ui-components",
         "design",
-        "landing page",
+        "landing-page",
         "templates",
-        "frontend",
-        "mcp",
-        "cli"
+        "mcp"
       ]
     }
   ]

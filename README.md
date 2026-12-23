@@ -1,24 +1,37 @@
-# 21st — Claude Code plugin
+<p align="center">
+  <a href="https://21st.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/serafimcloud/21st/main/.github/assets/logo-dark.svg"><img src="https://raw.githubusercontent.com/serafimcloud/21st/main/.github/assets/logo-light.svg" height="32" alt="21st"></picture></a>
+</p>
 
-One install wires up **both** the 21st MCP server and the 21st.dev Agent
-Skills in Claude Code, so Claude searches, installs and publishes on 21st.dev
-from the terminal or via MCP tool calls, instead of hand-writing UI.
+<p align="center">
+  <a href="https://21st.dev"><img src="https://raw.githubusercontent.com/serafimcloud/21st/main/.github/assets/marks.png" width="152" alt=""></a>
+</p>
 
-## What's inside
+<h1 align="center">21st for Claude Code</h1>
 
-- **MCP server `21st`** — the remote endpoint `https://21st.dev/api/mcp`
-  (JSON-RPC over HTTP). It lists four tools: `find` (components, themes,
-  templates, real landing-page sections and logos, and the code for one
-  result), `show` (put options in front of the user to pick), `create` (21st
-  AI drafts and editable videos), `check` (review UI code against one design
-  rule set) and `more` (list and call every other tool: bookmarks, teams,
-  publishing, usage). Search is
-  free; component code, generation and writes are metered.
-- **Skills**: the default `21st` skill (find, show, create, check, build and review UI
-  in the project's own language), plus four optional packs: `21st-registry`
-  (publish and manage components, themes and templates), `21st-design-sync`
-  (publish the project's design tokens as a theme), `21st-video` (editable
-  product videos) and `21st-ai` (generate and iterate with hosted 21st AI).
+<p align="center">
+  Claude finds real interfaces with their code, shows you options
+  and checks the UI it wrote.
+</p>
+
+<p align="center">
+  <a href="https://21st.dev">Open 21st</a> ·
+  <a href="https://21st.dev/docs">Docs</a> ·
+  <a href="https://x.com/i/chat/group_join/g2131617220790821258/8G9mRT8ILp">Community on X</a> ·
+  <a href="https://21st.dev/mcp/support">Support</a>
+</p>
+
+<p>
+  <a href="https://21st.dev/docs/inspiration">
+    <picture>
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/serafimcloud/21st/main/.github/assets/inspiration-phone.webp">
+      <img src="https://raw.githubusercontent.com/serafimcloud/21st/main/.github/assets/inspiration.webp" width="100%" alt="Searching 21st for the moment “Send invitations”. One result is picked and saved to Personal Taste.">
+    </picture>
+  </a>
+</p>
+
+One install adds **both** the 21st MCP server and the 21st skills to Claude Code,
+so Claude searches, installs and publishes on 21st instead of writing UI from
+nothing.
 
 ## Install
 
@@ -29,15 +42,43 @@ from the terminal or via MCP tool calls, instead of hand-writing UI.
    /plugin install 21st@21st
    ```
 
-   (`21st@21st` = plugin `21st` from marketplace `21st`. Replace
-   `21st-dev/claude-code-plugin` with the actual `<org>/<repo>` that hosts this
-   directory, or a local path / git URL.)
+   (`21st@21st` = plugin `21st` from marketplace `21st`. A fork,
+   a local path or a git URL works in place of `21st-dev/claude-code-plugin`.)
 
 2. Restart Claude Code (or reload), run `/mcp`, pick `plugin:21st:21st`,
    choose Authenticate and sign in to 21st in the browser.
 
 3. Verify with `/mcp`: you should see the `21st` server connected with
-   `find`, `show`, `create`, `check` and `more`.
+   `find`, `show`, `check` and `more`.
+
+## What's inside
+
+- **MCP server `21st`**: the remote endpoint `https://21st.dev/api/mcp`
+  (JSON-RPC over HTTP). Its main tools are `find` (components, themes,
+  templates, real landing-page sections and logos, and the code for one
+  result), `show` (put options in front of the user to pick), `check` (review
+  UI code against one design rule set) and `more` (list and call every other
+  tool: bookmarks, teams, publishing, videos, usage). Search is free;
+  component code has a daily limit on the free plan.
+- **Skills**: the default `21st` skill (find, show, draw on canvases, check, build and
+  review UI in the project's own language), plus three more: `21st-registry`
+  (publish and manage components, themes and templates), `21st-design-sync`
+  (publish the project's design tokens as a theme) and `21st-video` (editable
+  product videos).
+
+Canvases and Taste come from the 21st CLI, not from this plugin. The skill
+offers `npx -y @21st-dev/cli@latest setup` and runs it only after a yes. Setup
+connects your coding agents with its own copy of this plugin and turns this one
+off, so tools are never listed twice.
+
+<p>
+  <a href="https://21st.dev/docs/connect">
+    <picture>
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/serafimcloud/21st/main/.github/assets/terminal-phone.webp">
+      <img src="https://raw.githubusercontent.com/serafimcloud/21st/main/.github/assets/terminal.webp" width="100%" alt="Claude Code recalls the project's Taste and publishes two pricing directions to a 21st canvas.">
+    </picture>
+  </a>
+</p>
 
 ## Auth
 
@@ -70,7 +111,6 @@ plugins/
       21st-registry/        # optional packs
       21st-design-sync/
       21st-video/
-      21st-ai/
 ```
 
 Bundled paths in `plugin.json` use `${CLAUDE_PLUGIN_ROOT}` so they resolve

@@ -1,13 +1,26 @@
 {
   "name": "21st",
-  "description": "Find, show, create and check UI with 21st: search 12k+ components, themes, templates and real landing-page sections, put options in front of the user to pick, draft new UI with 21st AI, and review UI code against one design rule set.",
-  "version": "0.6.2",
+  "description": "Find real UI components, themes and landing page sections with their code, pick from previews, check UI code against one set of design rules, and draw screens on canvases with the 21st CLI.",
+  "version": "0.7.0",
   "author": {
     "name": "21st.dev",
     "url": "https://21st.dev"
   },
   "homepage": "https://21st.dev",
-  "keywords": ["react", "shadcn", "tailwind", "ui", "ui components", "components", "design", "landing page", "templates", "frontend", "mcp", "cli"],
+  "keywords": [
+    "21st",
+    "react",
+    "shadcn",
+    "tailwind",
+    "ui",
+    "ui-components",
+    "design",
+    "landing-page",
+    "templates",
+    "mcp"
+  ],
   "repository": "https://github.com/21st-dev/claude-code-plugin",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "displayName": "21st",
+  "privacyPolicyUrl": "https://21st.dev/privacy"
 }
