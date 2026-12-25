@@ -51,27 +51,28 @@ nothing.
    choose Authenticate and sign in to 21st in the browser.
 
 3. Verify with `/mcp`: you should see the `21st` server connected with
-   `find`, `show`, `check` and `more`.
+   `find`, `show`, `create`, `check` and `more`.
 
 ## What's inside
 
 - **MCP server `21st`**: the remote endpoint `https://21st.dev/api/mcp`
   (JSON-RPC over HTTP). Its main tools are `find` (components, themes,
   templates, real landing-page sections and logos, and the code for one
-  result), `show` (put options in front of the user to pick), `check` (review
-  UI code against one design rule set) and `more` (list and call every other
-  tool: bookmarks, teams, publishing, videos, usage). Search is free;
-  component code has a daily limit on the free plan.
+  result), `show` (put options in front of the user to pick), `create` (put
+  screens Claude drew on a canvas you open and comment on, or start a video),
+  `check` (review UI code against one design rule set) and `more` (list and
+  call every other tool: bookmarks, teams, publishing, videos, usage). Search
+  and canvases are free; component code has a daily limit on the free plan.
 - **Skills**: the default `21st` skill (find, show, draw on canvases, check, build and
   review UI in the project's own language), plus three more: `21st-registry`
   (publish and manage components, themes and templates), `21st-design-sync`
   (publish the project's design tokens as a theme) and `21st-video` (editable
   product videos).
 
-Canvases and Taste come from the 21st CLI, not from this plugin. The skill
-offers `npx -y @21st-dev/cli@latest setup` and runs it only after a yes. Setup
-connects your coding agents with its own copy of this plugin and turns this one
-off, so tools are never listed twice.
+Taste, and canvases drawn from files on your computer, come from the 21st CLI,
+not from this plugin: `npx -y @21st-dev/cli@latest setup`. Setup connects your
+coding agents with its own copy of this plugin and turns this one off, so tools
+are never listed twice.
 
 <p>
   <a href="https://21st.dev/docs/connect">

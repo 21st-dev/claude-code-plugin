@@ -32,10 +32,9 @@ Then run `/mcp`, choose `21st` and sign in.
 
 ## What it sends
 
-Claude sends 21st your search words, the ids of results you open, and the text
-of the UI files you ask it to check. Publishing and videos send what you choose
-to publish or upload. Canvases need the 21st CLI, which installs only after you
-say yes.
+Claude sends 21st your search words, the ids of results you open, the text of
+the UI files you ask it to check, and the screens it draws on a canvas for you.
+Publishing and videos send what you choose to publish or upload.
 
 Searching is free. Fetching component code has a daily limit on the free plan.
 
